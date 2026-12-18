@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:46:28.400313+00:00",
+  "updated": "2026-12-18T11:53:22.993793+00:00",
   "products": 20747,
   "totals": {
     "limited_availability": 98524,
@@ -596,7 +596,7 @@
     },
     "208": {
       "name": "Montér Randesund",
-      "google_store_code": "208",
+      "google_store_code": "455",
       "in_stock": 4528,
       "rows": 5371,
       "buy": 5371,
