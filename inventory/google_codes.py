@@ -1,5 +1,10 @@
 # Montér source code -> verified Google Business Profile store code
 GOOGLE_CODES = {
+    "nx-adbd600000-40": "577",
+    "nx-adbd580000-20": "592",
+    "nx-adbd610000-50": "585",
+    "nx-adbd570000-10": "587",
+    "nx-adbd590000-30": "608",
     "nx-adbd430000-40": "312999",
     "nx-adbd240000-10": "279158",
     "nx-adbd280000-10": "117944",
