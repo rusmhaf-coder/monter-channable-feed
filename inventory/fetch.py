@@ -7,7 +7,7 @@ def fetch(u):
     path=pathlib.Path('cache')/key
     for _ in range(3):
         try:
-            subprocess.run(['curl','-fsSL','--max-time','120','--compressed','-o',str(path),u],check=True)
+            subprocess.run(['curl','-fsSL','--max-time','120','--compressed','-H','Cache-Control: no-cache','-o',str(path),u],check=True)
             if next(ET.iterparse(path,events=['start']))[1].tag=='rss':
                 print(key,path.stat().st_size,flush=True)
                 return
