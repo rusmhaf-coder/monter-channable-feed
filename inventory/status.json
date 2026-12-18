@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:53:22.993793+00:00",
+  "updated": "2026-12-18T11:54:07.928391+00:00",
   "products": 20747,
   "totals": {
     "limited_availability": 98524,
@@ -460,7 +460,7 @@
     },
     "223": {
       "name": "Montér Farsund",
-      "google_store_code": "223",
+      "google_store_code": "117089",
       "in_stock": 3572,
       "rows": 4264,
       "buy": 4264,
