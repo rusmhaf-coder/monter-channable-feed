@@ -8,3 +8,6 @@ Feedens nøkkel er store_code og id. Lokale priser, kampanjepriser, tilgjengelig
 
 Kjør python3 fetch.py og deretter python3 merge.py i denne mappen med Python 3.11+ og curl. Bruk en ren cache ved ny kontroll. Sett valgfritt GitHub Actions-hemmeligheten MAIN_FEED til Channable-hovedfeedens URL for daglig ID- og prissammenligning. Uten den kontrolleres lokale data alene. main_checked viser om sammenligning ble gjennomført. Prisforskjeller er kontrollpunkter, og lokale tilbud kan være gyldige. issues.csv er en kjøringsrapport med sju dagers oppbevaring.
 
+## Butikkoder
+
+Kilde-URL og kontroll av innkommende store_code bruker Montér-koden. google_codes.py oversetter bare utgående store_code for de 39 avklarte profilene. Andre koder beholdes. Nøklene i status.json er Montér-koder. Feltet google_store_code viser hva som sendes til Google. Ukjent kildekode i tabellen eller kollisjon mellom utgående koder stopper publisering.

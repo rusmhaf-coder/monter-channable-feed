@@ -45,7 +45,19 @@ def normalize(d,code):
     elif units<3 and d['availability']=='in_stock':
         d['availability']='limited_availability'
     return flags
+from google_codes import GOOGLE_CODES
+
+def output_codes(mapping):
+    sources={url.split('=')[-1] for _,url in stores}
+    if set(mapping)-sources or any(not v or v.strip()!=v for v in mapping.values()):
+        raise ValueError('Invalid Google store code mapping')
+    result={k:mapping.get(k,k) for k in sources}
+    if len(set(result.values()))!=len(stores):
+        raise ValueError('Duplicate Google store code')
+    return result
+
 def run():
+    codes=output_codes(GOOGLE_CODES)
     main={d['id']:(d.get('price'),d.get('sale_price'),d.get('title')) for d in items('cache/main')} if Path('cache/main').exists() else {}
     counts=Counter()
     ids=set()
@@ -54,7 +66,7 @@ def run():
     previous=json.loads(prior.read_text())['stores'] if prior.exists() else {}
     with gzip.open('inventory.tmp','wt',encoding='utf8',compresslevel=6) as out,open('issues.csv','w',encoding='utf-8-sig') as report:
         w=csv.writer(report,delimiter=';')
-        w.writerow(['Varehus','Kode','Varenummer','Tittel','Antall i kilde','Pris lokalt','Tilbud lokalt','Pris hovedfeed','Tilbud hovedfeed','Kontroll'])
+        w.writerow(['Varehus','Kildekode','Google-kode','Varenummer','Tittel','Antall i kilde','Pris lokalt','Tilbud lokalt','Pris hovedfeed','Tilbud hovedfeed','Kontroll'])
         out.write('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0"><channel><title>Montér Norge</title><link>https://www.monter.no/</link><description>Local inventory</description>\n')
         for name,url in stores:
             code=url.split('=')[-1]
@@ -63,6 +75,7 @@ def run():
             for d in items('cache/'+code):
                 q=d.get('quantity')
                 flags=normalize(d,code)
+                d['store_code']=codes[code]
                 i=d['id']
                 if i in seen: raise ValueError(('duplicate',code,i))
                 seen.add(i)
@@ -74,7 +87,7 @@ def run():
                         if p!=d['price']: flags.append('ulik_pris')
                         if s!=d.get('sale_price'): flags.append('ulikt_tilbud')
                 if flags:
-                    w.writerow([name,code,i,t,q,d['price'],d.get('sale_price'),p,s,', '.join(flags)])
+                    w.writerow([name,code,codes[code],i,t,q,d['price'],d.get('sale_price'),p,s,', '.join(flags)])
                 c.update(flags)
                 if 'utelatt_prisrad' in flags: continue
                 c[d['availability']]+=1
@@ -85,11 +98,11 @@ def run():
                 out.write('<item>'+''.join(f'<g:{k}>{escape(d[k])}</g:{k}>' for k in keys if d.get(k))+'</item>\n')
             if not seen and code=='354' and not previous.get(code,{}).get('rows'):
                 c.update({'rows':0,'tom_kilde':1})
-                w.writerow([name,code]+['']*7+['tom_kilde'])
+                w.writerow([name,code,codes[code]]+['']*7+['tom_kilde'])
                 print('::warning::Montér Bømlo (354) has no stock records')
             elif not c['rows'] or c['rows']<len(seen)*0.95 or c['rows']<previous.get(code,{}).get('rows',0)*0.7:
                 raise ValueError(('empty or large drop',code,len(seen)))
-            details.append((code,dict(name=name,**c)))
+            details.append((code,dict(name=name,google_store_code=codes[code],**c)))
             counts.update(c)
         out.write('</channel></rss>\n')
     with gzip.open('inventory.tmp') as stream:
@@ -99,4 +112,3 @@ def run():
     prior.write_text(json.dumps(dict(**summary,stores=dict(details)),ensure_ascii=False,indent=2)+'\n')
     os.replace('inventory.tmp','inventory.xml.gz')
 if __name__=='__main__': run()
-

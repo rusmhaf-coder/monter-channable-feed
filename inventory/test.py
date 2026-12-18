@@ -23,3 +23,9 @@ try: normalize(sample(),'372')
 except ValueError: pass
 else: raise AssertionError
 
+codes=output_codes(GOOGLE_CODES)
+assert len(codes)==128 and codes['722']=='278113' and codes['169']=='169'
+for bad in ({'722':'169'},{'missing':'1'},{'722':''}):
+    try: output_codes(bad)
+    except ValueError: pass
+    else: raise AssertionError(bad)
