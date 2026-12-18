@@ -10,4 +10,4 @@ Kjør python3 fetch.py og deretter python3 merge.py i denne mappen med Python 3.
 
 ## Butikkoder
 
-Kilde-URL og kontroll av innkommende store_code bruker Montér-koden. google_codes.py oversetter bare utgående store_code for de 39 avklarte profilene. Andre koder beholdes. Nøklene i status.json er Montér-koder. Feltet google_store_code viser hva som sendes til Google. Ukjent kildekode i tabellen eller kollisjon mellom utgående koder stopper publisering.
+Kilde-URL og kontroll av innkommende store_code bruker Montér-koden. google_codes.py oversetter bare utgående store_code for avklarte profiler. Andre koder beholdes. Nøklene i status.json er Montér-koder. Feltet google_store_code viser hva som sendes til Google. Ukjent kildekode i tabellen eller kollisjon mellom utgående koder stopper publisering.

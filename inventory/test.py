@@ -29,3 +29,5 @@ for bad in ({'722':'169'},{'missing':'1'},{'722':''}):
     try: output_codes(bad)
     except ValueError: pass
     else: raise AssertionError(bad)
+
+assert codes['728']=='278118' and codes['nx-adbf210000-1']=='302973'
