@@ -32,13 +32,18 @@ def normalize(d,code):
     if d.get('pickup_method','buy') not in ('buy','reserve','ship_to_store','not_supported'):
         raise ValueError((code,d['id'],'pickup_method'))
     q=d.get('quantity','')
-    if not re.fullmatch('[0-9]+',q):
-        d.pop('quantity',None)
-        flags.append('utelatt_antall')
-        if re.fullmatch(r'0\.[0-9]+',q): flags.append('under_en')
-    elif int(q)==0 and d['availability']=='in_stock':
+    if not re.fullmatch(r'[0-9]+(?:[.][0-9]+)?',q):
+        raise ValueError((code,d['id'],'invalid quantity',q))
+    raw=Decimal(q)
+    units=int(raw)
+    if raw!=units:
+        flags.append('avrundet_ned')
+        if units==0: flags.append('under_en')
+    d['quantity']=str(units)
+    if units==0:
         d['availability']='out_of_stock'
-        flags.append('null_lager')
+    elif units<3 and d['availability']=='in_stock':
+        d['availability']='limited_availability'
     return flags
 def run():
     main={d['id']:(d.get('price'),d.get('sale_price'),d.get('title')) for d in items('cache/main')} if Path('cache/main').exists() else {}
@@ -72,6 +77,7 @@ def run():
                     w.writerow([name,code,i,t,q,d['price'],d.get('sale_price'),p,s,', '.join(flags)])
                 c.update(flags)
                 if 'utelatt_prisrad' in flags: continue
+                c[d['availability']]+=1
                 ids.add(i)
                 c['rows']+=1
                 c[d.get('pickup_method','uten_hentemetode')]+=1
@@ -93,3 +99,4 @@ def run():
     prior.write_text(json.dumps(dict(**summary,stores=dict(details)),ensure_ascii=False,indent=2)+'\n')
     os.replace('inventory.tmp','inventory.xml.gz')
 if __name__=='__main__': run()
+
