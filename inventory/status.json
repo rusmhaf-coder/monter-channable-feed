@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:56:51.682282+00:00",
+  "updated": "2026-12-18T11:46:28.400313+00:00",
   "products": 20747,
   "totals": {
     "limited_availability": 98524,
@@ -68,7 +68,7 @@
     },
     "nx-adbf210000-1": {
       "name": "Montér Bloch",
-      "google_store_code": "nx-adbf210000-1",
+      "google_store_code": "302973",
       "limited_availability": 668,
       "rows": 2641,
       "reserve": 2641,
@@ -510,7 +510,7 @@
     },
     "728": {
       "name": "Montér Mosjøen",
-      "google_store_code": "728",
+      "google_store_code": "278118",
       "in_stock": 3879,
       "rows": 4716,
       "buy": 4716,
