@@ -1,14 +1,17 @@
 {
-  "updated": "2026-12-18T08:58:32.348231+00:00",
+  "updated": "2026-12-18T09:04:35.059509+00:00",
   "products": 20747,
   "totals": {
+    "limited_availability": 98524,
     "rows": 516739,
     "reserve": 94093,
     "uten_hentetid": 516739,
+    "in_stock": 417229,
     "prisformat": 46,
     "utelatt_prisrad": 6,
-    "utelatt_antall": 16666,
+    "avrundet_ned": 16666,
     "under_en": 986,
+    "out_of_stock": 986,
     "buy": 422646,
     "tom_kilde": 1
   },
@@ -16,656 +19,879 @@
   "stores": {
     "nx-adbd430000-30": {
       "name": "Montér Vøyenenga",
+      "limited_availability": 652,
       "rows": 3102,
       "reserve": 3102,
       "uten_hentetid": 3102,
+      "in_stock": 2450,
       "prisformat": 1
     },
     "nx-adbd430000-40": {
       "name": "Montér Vollen",
+      "limited_availability": 369,
       "rows": 1953,
       "reserve": 1953,
-      "uten_hentetid": 1953
+      "uten_hentetid": 1953,
+      "in_stock": 1584
     },
     "nx-adbd430000-20": {
       "name": "Montér Asker",
+      "in_stock": 3032,
       "rows": 3540,
       "reserve": 3540,
       "uten_hentetid": 3540,
+      "limited_availability": 508,
       "prisformat": 1
     },
     "nx-adbd250000-1": {
       "name": "Montér Østlyngen",
+      "in_stock": 1800,
       "rows": 2622,
       "reserve": 2622,
       "uten_hentetid": 2622,
+      "limited_availability": 822,
       "prisformat": 1,
       "utelatt_prisrad": 1
     },
     "nx-adbd240000-10": {
       "name": "Montér Storkaas",
+      "in_stock": 2102,
       "rows": 2879,
       "reserve": 2879,
-      "uten_hentetid": 2879
+      "uten_hentetid": 2879,
+      "limited_availability": 777
     },
     "nx-adbf210000-1": {
       "name": "Montér Bloch",
+      "limited_availability": 668,
       "rows": 2641,
       "reserve": 2641,
       "uten_hentetid": 2641,
+      "in_stock": 1973,
       "prisformat": 1
     },
     "nx-adbd110000-1": {
       "name": "Montér Ulefoss",
+      "in_stock": 252,
       "rows": 427,
       "reserve": 427,
-      "uten_hentetid": 427
+      "uten_hentetid": 427,
+      "limited_availability": 175
     },
     "nx-adbd280000-10": {
       "name": "Montér Båstad",
+      "limited_availability": 181,
       "rows": 577,
       "reserve": 577,
       "uten_hentetid": 577,
-      "utelatt_antall": 23,
-      "under_en": 4
+      "in_stock": 392,
+      "avrundet_ned": 23,
+      "under_en": 4,
+      "out_of_stock": 4
     },
     "nx-adbd580000-20": {
       "name": "Montér Knarrlagsund",
+      "in_stock": 1461,
       "rows": 2303,
       "reserve": 2303,
-      "uten_hentetid": 2303
+      "uten_hentetid": 2303,
+      "limited_availability": 842
     },
     "nx-adbd410000-10": {
       "name": "Montér Storefoss",
+      "limited_availability": 1090,
       "rows": 3975,
       "reserve": 3975,
       "uten_hentetid": 3975,
+      "in_stock": 2885,
       "prisformat": 1
     },
     "nx-adbd410000-20": {
       "name": "Montér Beitostølen",
+      "in_stock": 1679,
       "rows": 2083,
       "reserve": 2083,
-      "uten_hentetid": 2083
+      "uten_hentetid": 2083,
+      "limited_availability": 404
     },
     "nx-adbd380000-10": {
       "name": "Montér Kvinnherad",
+      "limited_availability": 640,
       "rows": 2224,
       "reserve": 2224,
-      "uten_hentetid": 2224
+      "uten_hentetid": 2224,
+      "in_stock": 1584
     },
     "nx-adbd450000-10": {
       "name": "Montér Flisa",
+      "in_stock": 3085,
       "rows": 3965,
       "reserve": 3965,
-      "uten_hentetid": 3965
+      "uten_hentetid": 3965,
+      "limited_availability": 880
     },
     "nx-adbd370000-10": {
       "name": "Montér Hatlestrand",
+      "limited_availability": 419,
       "rows": 1562,
       "reserve": 1562,
       "uten_hentetid": 1562,
+      "in_stock": 1143,
       "prisformat": 1
     },
     "nx-adbf220000-10": {
       "name": "Montér Nordkapp",
+      "in_stock": 1227,
       "rows": 2291,
       "reserve": 2291,
-      "uten_hentetid": 2291
+      "uten_hentetid": 2291,
+      "limited_availability": 1064
     },
     "nx-adbd630000-10": {
       "name": "Montér Måløy",
+      "limited_availability": 716,
       "rows": 2544,
       "reserve": 2544,
       "uten_hentetid": 2544,
-      "utelatt_antall": 181,
-      "under_en": 29
+      "in_stock": 1799,
+      "avrundet_ned": 181,
+      "under_en": 29,
+      "out_of_stock": 29
     },
     "nx-adbd520000-10": {
       "name": "Montér Øygarden",
+      "in_stock": 2484,
       "rows": 3314,
       "reserve": 3314,
-      "uten_hentetid": 3314
+      "uten_hentetid": 3314,
+      "limited_availability": 830
     },
     "nx-adbd180000-1": {
       "name": "Montér Lofoten",
+      "in_stock": 1993,
       "rows": 2864,
       "reserve": 2864,
-      "uten_hentetid": 2864
+      "uten_hentetid": 2864,
+      "limited_availability": 871
     },
     "nx-adbd440000-10": {
       "name": "Montér Karasjok",
+      "in_stock": 1128,
       "rows": 1886,
       "reserve": 1886,
-      "uten_hentetid": 1886
+      "uten_hentetid": 1886,
+      "limited_availability": 758
     },
     "nx-adbd610000-50": {
       "name": "Montér Aure",
+      "in_stock": 1300,
       "rows": 1993,
       "reserve": 1993,
-      "uten_hentetid": 1993
+      "uten_hentetid": 1993,
+      "limited_availability": 693
     },
     "nx-adbd590000-30": {
       "name": "Montér Fillan",
+      "limited_availability": 619,
       "rows": 1720,
       "reserve": 1720,
-      "uten_hentetid": 1720
+      "uten_hentetid": 1720,
+      "in_stock": 1101
     },
     "nx-adbd600000-40": {
       "name": "Montér Stjørna",
+      "limited_availability": 758,
       "rows": 2314,
       "reserve": 2314,
-      "uten_hentetid": 2314
+      "uten_hentetid": 2314,
+      "in_stock": 1556
     },
     "nx-adbd570000-10": {
       "name": "Montér Frøya",
+      "in_stock": 1232,
       "rows": 1798,
       "reserve": 1798,
-      "uten_hentetid": 1798
+      "uten_hentetid": 1798,
+      "limited_availability": 566
     },
     "nx-adbd300000-30": {
       "name": "Montér Mo i Rana",
+      "in_stock": 2448,
       "rows": 3234,
       "reserve": 3234,
       "uten_hentetid": 3234,
-      "utelatt_antall": 2,
+      "limited_availability": 786,
+      "avrundet_ned": 2,
       "prisformat": 2,
       "utelatt_prisrad": 2
     },
     "nx-adbd300000-20": {
       "name": "Montér Lovund",
+      "in_stock": 1648,
       "rows": 2774,
       "reserve": 2774,
       "uten_hentetid": 2774,
+      "limited_availability": 1126,
       "prisformat": 2,
       "utelatt_prisrad": 2
     },
     "nx-adbd300000-10": {
       "name": "Montér Lurøy",
+      "in_stock": 1526,
       "rows": 2665,
       "reserve": 2665,
       "uten_hentetid": 2665,
+      "limited_availability": 1138,
       "prisformat": 1,
       "utelatt_prisrad": 1,
-      "utelatt_antall": 1,
-      "under_en": 1
+      "avrundet_ned": 1,
+      "under_en": 1,
+      "out_of_stock": 1
     },
     "nx-adbd400000-10": {
       "name": "Montér Sauda",
+      "in_stock": 2165,
       "rows": 2826,
       "reserve": 2826,
-      "uten_hentetid": 2826
+      "uten_hentetid": 2826,
+      "limited_availability": 661
     },
     "nx-adbd270000-1": {
       "name": "Montér Kvismo",
+      "in_stock": 2521,
       "rows": 3316,
       "reserve": 3316,
       "uten_hentetid": 3316,
+      "limited_availability": 795,
       "prisformat": 1
     },
     "nx-adbd310000-10": {
       "name": "Montér Evje",
+      "limited_availability": 811,
       "rows": 2631,
       "reserve": 2631,
       "uten_hentetid": 2631,
-      "utelatt_antall": 1
+      "in_stock": 1820,
+      "avrundet_ned": 1
     },
     "nx-adbd460000-1": {
       "name": "Montér Grong",
+      "in_stock": 1635,
       "rows": 2381,
       "reserve": 2381,
-      "uten_hentetid": 2381
+      "uten_hentetid": 2381,
+      "limited_availability": 746
     },
     "nx-adbd460000-2": {
       "name": "Montér Overhalla",
+      "limited_availability": 623,
       "rows": 2533,
       "reserve": 2533,
-      "uten_hentetid": 2533
+      "uten_hentetid": 2533,
+      "in_stock": 1910
     },
     "nx-adbd530000-10": {
       "name": "Montér Seljord",
+      "in_stock": 3097,
       "rows": 4461,
       "reserve": 4461,
       "uten_hentetid": 4461,
+      "limited_availability": 1364,
       "prisformat": 1,
-      "utelatt_antall": 1
+      "avrundet_ned": 1
     },
     "nx-adbd480000-10": {
       "name": "Montér Koppang",
+      "in_stock": 593,
       "rows": 1006,
       "reserve": 1006,
-      "uten_hentetid": 1006
+      "uten_hentetid": 1006,
+      "limited_availability": 413
     },
     "nx-adbd340000-10": {
       "name": "Montér Klett",
+      "in_stock": 1911,
       "rows": 2954,
       "reserve": 2954,
       "uten_hentetid": 2954,
-      "utelatt_antall": 1,
-      "under_en": 1
+      "limited_availability": 1042,
+      "avrundet_ned": 1,
+      "under_en": 1,
+      "out_of_stock": 1
     },
     "nx-adbd330000-10": {
       "name": "Monter Seimen",
+      "limited_availability": 1075,
       "rows": 2988,
       "reserve": 2988,
-      "uten_hentetid": 2988
+      "uten_hentetid": 2988,
+      "in_stock": 1913
     },
     "nx-adbd290000-10": {
       "name": "Montér Kvam",
+      "in_stock": 1561,
       "rows": 2077,
       "reserve": 2077,
-      "uten_hentetid": 2077
+      "uten_hentetid": 2077,
+      "limited_availability": 516
     },
     "nx-adbd350000-10": {
       "name": "Montér Kragerø",
+      "in_stock": 2963,
       "rows": 3670,
       "reserve": 3670,
       "uten_hentetid": 3670,
+      "limited_availability": 707,
       "prisformat": 1
     },
     "351": {
       "name": "Montér Stormarked Haugesund",
+      "in_stock": 5165,
       "rows": 6181,
       "buy": 6181,
       "uten_hentetid": 6181,
-      "utelatt_antall": 296,
+      "limited_availability": 994,
+      "avrundet_ned": 296,
       "under_en": 22,
+      "out_of_stock": 22,
       "prisformat": 1
     },
     "222": {
       "name": "Montér Vanse",
+      "in_stock": 3596,
       "rows": 4590,
       "buy": 4590,
       "uten_hentetid": 4590,
-      "utelatt_antall": 337,
+      "limited_availability": 972,
+      "avrundet_ned": 337,
       "under_en": 22,
+      "out_of_stock": 22,
       "prisformat": 1
     },
     "221": {
       "name": "Montér Lyngdal",
+      "in_stock": 3971,
       "rows": 4931,
       "buy": 4931,
       "uten_hentetid": 4931,
-      "utelatt_antall": 237,
+      "limited_availability": 946,
+      "avrundet_ned": 237,
       "under_en": 14,
+      "out_of_stock": 14,
       "prisformat": 1
     },
     "225": {
       "name": "Montér Kvinesdal",
+      "in_stock": 3086,
       "rows": 3947,
       "buy": 3947,
       "uten_hentetid": 3947,
-      "utelatt_antall": 362,
+      "limited_availability": 835,
+      "avrundet_ned": 362,
       "under_en": 26,
+      "out_of_stock": 26,
       "prisformat": 1
     },
     "376": {
       "name": "Montér Førde",
+      "limited_availability": 1050,
       "rows": 4985,
       "buy": 4985,
       "uten_hentetid": 4985,
-      "utelatt_antall": 295,
-      "under_en": 24
+      "in_stock": 3911,
+      "avrundet_ned": 295,
+      "under_en": 24,
+      "out_of_stock": 24
     },
     "224": {
       "name": "Montér Flekkefjord",
+      "in_stock": 3046,
       "rows": 3639,
       "buy": 3639,
       "uten_hentetid": 3639,
-      "utelatt_antall": 241,
+      "limited_availability": 575,
+      "avrundet_ned": 241,
       "under_en": 18,
+      "out_of_stock": 18,
       "prisformat": 1
     },
     "223": {
       "name": "Montér Farsund",
+      "in_stock": 3572,
       "rows": 4264,
       "buy": 4264,
       "uten_hentetid": 4264,
-      "utelatt_antall": 259,
+      "limited_availability": 680,
+      "avrundet_ned": 259,
       "under_en": 12,
+      "out_of_stock": 12,
       "prisformat": 1
     },
     "385": {
       "name": "Montér Røsand",
+      "in_stock": 3174,
       "rows": 3842,
       "buy": 3842,
       "uten_hentetid": 3842,
-      "utelatt_antall": 125,
-      "under_en": 12
+      "limited_availability": 656,
+      "avrundet_ned": 125,
+      "under_en": 12,
+      "out_of_stock": 12
     },
     "146": {
       "name": "Montér Svelvik",
+      "in_stock": 4242,
       "rows": 5271,
       "buy": 5271,
       "uten_hentetid": 5271,
-      "utelatt_antall": 183,
+      "avrundet_ned": 183,
+      "limited_availability": 1022,
       "under_en": 7,
+      "out_of_stock": 7,
       "prisformat": 1
     },
     "722": {
       "name": "Montér Brønnøysund",
+      "limited_availability": 1355,
       "rows": 5346,
       "buy": 5346,
       "uten_hentetid": 5346,
-      "utelatt_antall": 184,
-      "under_en": 17
+      "in_stock": 3974,
+      "avrundet_ned": 184,
+      "under_en": 17,
+      "out_of_stock": 17
     },
     "728": {
       "name": "Montér Mosjøen",
+      "in_stock": 3879,
       "rows": 4716,
       "buy": 4716,
       "uten_hentetid": 4716,
-      "utelatt_antall": 198,
-      "under_en": 12
+      "limited_availability": 825,
+      "avrundet_ned": 198,
+      "under_en": 12,
+      "out_of_stock": 12
     },
     "730": {
       "name": "Montér Ørnes",
+      "limited_availability": 1225,
       "rows": 5223,
       "buy": 5223,
       "uten_hentetid": 5223,
-      "utelatt_antall": 210,
-      "under_en": 6
+      "in_stock": 3992,
+      "avrundet_ned": 210,
+      "under_en": 6,
+      "out_of_stock": 6
     },
     "731": {
       "name": "Montér Halsa",
+      "in_stock": 2969,
       "rows": 3653,
       "buy": 3653,
       "uten_hentetid": 3653,
-      "utelatt_antall": 139,
-      "under_en": 14
+      "limited_availability": 670,
+      "avrundet_ned": 139,
+      "under_en": 14,
+      "out_of_stock": 14
     },
     "726": {
       "name": "Montér Herøy",
+      "in_stock": 2848,
       "rows": 3586,
       "buy": 3586,
       "uten_hentetid": 3586,
-      "utelatt_antall": 185,
+      "limited_availability": 709,
+      "avrundet_ned": 185,
       "under_en": 29,
+      "out_of_stock": 29,
       "prisformat": 1
     },
     "725": {
       "name": "Montér Sandnessjøen",
+      "limited_availability": 1285,
       "rows": 6111,
       "buy": 6111,
       "uten_hentetid": 6111,
-      "utelatt_antall": 190,
+      "in_stock": 4820,
+      "avrundet_ned": 190,
       "under_en": 6,
+      "out_of_stock": 6,
       "prisformat": 1
     },
     "723": {
       "name": "Montér Vega",
+      "in_stock": 2688,
       "rows": 3173,
       "buy": 3173,
       "uten_hentetid": 3173,
-      "utelatt_antall": 60,
-      "under_en": 1
+      "limited_availability": 484,
+      "avrundet_ned": 60,
+      "under_en": 1,
+      "out_of_stock": 1
     },
     "145": {
       "name": "Montér Hurum",
+      "in_stock": 3394,
       "rows": 4160,
       "buy": 4160,
       "uten_hentetid": 4160,
-      "utelatt_antall": 118,
-      "under_en": 1
+      "limited_availability": 765,
+      "avrundet_ned": 118,
+      "under_en": 1,
+      "out_of_stock": 1
     },
     "208": {
       "name": "Montér Randesund",
+      "in_stock": 4528,
       "rows": 5371,
       "buy": 5371,
       "uten_hentetid": 5371,
-      "utelatt_antall": 271,
-      "under_en": 5
+      "limited_availability": 838,
+      "avrundet_ned": 271,
+      "under_en": 5,
+      "out_of_stock": 5
     },
     "143": {
       "name": "Montér Gulskogen",
+      "in_stock": 4278,
       "rows": 5165,
       "buy": 5165,
       "uten_hentetid": 5165,
-      "utelatt_antall": 160,
-      "under_en": 4
+      "limited_availability": 883,
+      "avrundet_ned": 160,
+      "under_en": 4,
+      "out_of_stock": 4
     },
     "786": {
       "name": "Montér Storslett",
+      "in_stock": 3427,
       "rows": 4309,
       "buy": 4309,
       "uten_hentetid": 4309,
-      "utelatt_antall": 91,
+      "limited_availability": 872,
+      "avrundet_ned": 91,
       "under_en": 10,
+      "out_of_stock": 10,
       "prisformat": 1
     },
     "785": {
       "name": "Montér Storsteinnes",
+      "in_stock": 2622,
       "rows": 3268,
       "buy": 3268,
       "uten_hentetid": 3268,
-      "utelatt_antall": 50,
-      "under_en": 3
+      "limited_availability": 643,
+      "avrundet_ned": 50,
+      "under_en": 3,
+      "out_of_stock": 3
     },
     "784": {
       "name": "Montér Finnsnes",
+      "in_stock": 4149,
       "rows": 5062,
       "buy": 5062,
       "uten_hentetid": 5062,
-      "utelatt_antall": 144,
-      "under_en": 4
+      "limited_availability": 909,
+      "avrundet_ned": 144,
+      "under_en": 4,
+      "out_of_stock": 4
     },
     "783": {
       "name": "Montér Tromsdalen",
+      "in_stock": 2897,
       "rows": 3395,
       "buy": 3395,
       "uten_hentetid": 3395,
-      "utelatt_antall": 78,
-      "under_en": 2
+      "limited_availability": 496,
+      "avrundet_ned": 78,
+      "under_en": 2,
+      "out_of_stock": 2
     },
     "781": {
       "name": "Montér Tromsø",
+      "in_stock": 6120,
       "rows": 7206,
       "buy": 7206,
       "uten_hentetid": 7206,
-      "utelatt_antall": 134,
-      "under_en": 6
+      "limited_availability": 1080,
+      "avrundet_ned": 134,
+      "under_en": 6,
+      "out_of_stock": 6
     },
     "769": {
       "name": "Montér Andenes",
+      "in_stock": 3806,
       "rows": 4512,
       "buy": 4512,
       "uten_hentetid": 4512,
-      "utelatt_antall": 104,
-      "under_en": 1
+      "limited_availability": 705,
+      "avrundet_ned": 104,
+      "under_en": 1,
+      "out_of_stock": 1
     },
     "768": {
       "name": "Montér Øksnes",
+      "in_stock": 2579,
       "rows": 3132,
       "buy": 3132,
       "uten_hentetid": 3132,
-      "utelatt_antall": 69,
-      "under_en": 4
+      "limited_availability": 549,
+      "avrundet_ned": 69,
+      "under_en": 4,
+      "out_of_stock": 4
     },
     "767": {
       "name": "Montér Sortland",
+      "limited_availability": 872,
       "rows": 4269,
       "buy": 4269,
       "uten_hentetid": 4269,
-      "utelatt_antall": 74,
-      "under_en": 3
+      "in_stock": 3394,
+      "avrundet_ned": 74,
+      "under_en": 3,
+      "out_of_stock": 3
     },
     "765": {
       "name": "Montér Narvik",
+      "in_stock": 3974,
       "rows": 4782,
       "buy": 4782,
       "uten_hentetid": 4782,
-      "utelatt_antall": 186,
-      "under_en": 11
+      "limited_availability": 797,
+      "avrundet_ned": 186,
+      "under_en": 11,
+      "out_of_stock": 11
     },
     "760": {
       "name": "Montér Harstad",
+      "limited_availability": 1007,
       "rows": 6638,
       "buy": 6638,
       "uten_hentetid": 6638,
-      "utelatt_antall": 171,
-      "under_en": 4
+      "in_stock": 5627,
+      "avrundet_ned": 171,
+      "under_en": 4,
+      "out_of_stock": 4
     },
     "374": {
       "name": "Montér Åsane",
+      "in_stock": 5275,
       "rows": 6132,
       "buy": 6132,
       "uten_hentetid": 6132,
-      "utelatt_antall": 270,
+      "limited_availability": 838,
+      "avrundet_ned": 270,
       "under_en": 19,
+      "out_of_stock": 19,
       "prisformat": 1
     },
     "392": {
       "name": "Montér Brekstad",
+      "in_stock": 4222,
       "rows": 5124,
       "buy": 5124,
       "uten_hentetid": 5124,
-      "utelatt_antall": 79
+      "limited_availability": 902,
+      "avrundet_ned": 79
     },
     "373": {
       "name": "Montér Os Byggsenter",
+      "in_stock": 3749,
       "rows": 4438,
       "buy": 4438,
       "uten_hentetid": 4438,
-      "utelatt_antall": 164,
-      "under_en": 11
+      "limited_availability": 678,
+      "avrundet_ned": 164,
+      "under_en": 11,
+      "out_of_stock": 11
     },
     "122": {
       "name": "Montér Vestby",
+      "in_stock": 4306,
       "rows": 5165,
       "buy": 5165,
       "uten_hentetid": 5165,
-      "utelatt_antall": 150,
-      "under_en": 3
+      "limited_availability": 856,
+      "avrundet_ned": 150,
+      "under_en": 3,
+      "out_of_stock": 3
     },
     "119": {
       "name": "Montér Stabekk",
+      "in_stock": 4770,
       "rows": 5693,
       "buy": 5693,
       "uten_hentetid": 5693,
-      "utelatt_antall": 147,
+      "limited_availability": 920,
+      "avrundet_ned": 147,
       "under_en": 3,
+      "out_of_stock": 3,
       "prisformat": 1
     },
     "174": {
       "name": "Montér Almenningsbutikken AS",
+      "in_stock": 3103,
       "rows": 3910,
       "buy": 3910,
       "uten_hentetid": 3910,
-      "utelatt_antall": 318,
-      "under_en": 28
+      "limited_availability": 779,
+      "avrundet_ned": 318,
+      "under_en": 28,
+      "out_of_stock": 28
     },
     "307": {
       "name": "Montér Bryne",
+      "in_stock": 3918,
       "rows": 4757,
       "buy": 4757,
       "uten_hentetid": 4757,
-      "utelatt_antall": 200,
-      "under_en": 12
+      "limited_availability": 827,
+      "avrundet_ned": 200,
+      "under_en": 12,
+      "out_of_stock": 12
     },
     "142": {
       "name": "Montér Holmestrand",
+      "in_stock": 4726,
       "rows": 5632,
       "buy": 5632,
       "uten_hentetid": 5632,
-      "utelatt_antall": 201,
-      "under_en": 7
+      "limited_availability": 899,
+      "avrundet_ned": 201,
+      "under_en": 7,
+      "out_of_stock": 7
     },
     "141": {
       "name": "Montér Tønsberg",
+      "in_stock": 6152,
       "rows": 7145,
       "buy": 7145,
       "uten_hentetid": 7145,
-      "utelatt_antall": 210,
-      "under_en": 4
+      "limited_availability": 989,
+      "avrundet_ned": 210,
+      "under_en": 4,
+      "out_of_stock": 4
     },
     "118": {
       "name": "Montér Jessheim",
+      "in_stock": 4187,
       "rows": 4746,
       "buy": 4746,
       "uten_hentetid": 4746,
-      "utelatt_antall": 113
+      "limited_availability": 559,
+      "avrundet_ned": 113
     },
     "206": {
       "name": "Montér Risør",
+      "in_stock": 3996,
       "rows": 4915,
       "buy": 4915,
       "uten_hentetid": 4915,
-      "utelatt_antall": 243,
+      "limited_availability": 899,
+      "avrundet_ned": 243,
       "under_en": 20,
+      "out_of_stock": 20,
       "prisformat": 1
     },
     "358": {
       "name": "Montér Etne",
+      "in_stock": 3188,
       "rows": 3960,
       "buy": 3960,
       "uten_hentetid": 3960,
-      "utelatt_antall": 182,
+      "avrundet_ned": 182,
+      "limited_availability": 761,
       "under_en": 11,
+      "out_of_stock": 11,
       "prisformat": 1
     },
     "112": {
       "name": "Montér Halden",
+      "in_stock": 5026,
       "rows": 5795,
       "buy": 5795,
       "uten_hentetid": 5795,
-      "utelatt_antall": 214,
-      "under_en": 10
+      "limited_availability": 759,
+      "avrundet_ned": 214,
+      "under_en": 10,
+      "out_of_stock": 10
     },
     "173": {
       "name": "Montér Trysil",
+      "in_stock": 3536,
       "rows": 4190,
       "buy": 4190,
       "uten_hentetid": 4190,
-      "utelatt_antall": 165,
-      "under_en": 11
+      "limited_availability": 643,
+      "avrundet_ned": 165,
+      "under_en": 11,
+      "out_of_stock": 11
     },
     "111": {
       "name": "Montér Lier",
+      "in_stock": 4554,
       "rows": 5393,
       "buy": 5393,
       "uten_hentetid": 5393,
-      "utelatt_antall": 116,
-      "under_en": 5
+      "limited_availability": 834,
+      "avrundet_ned": 116,
+      "under_en": 5,
+      "out_of_stock": 5
     },
     "384": {
       "name": "Montér Rauma",
+      "in_stock": 4175,
       "rows": 5064,
       "buy": 5064,
       "uten_hentetid": 5064,
-      "utelatt_antall": 160,
-      "under_en": 3
+      "limited_availability": 886,
+      "avrundet_ned": 160,
+      "under_en": 3,
+      "out_of_stock": 3
     },
     "382": {
       "name": "Montér Eidsvåg i Romsdal",
+      "in_stock": 2497,
       "rows": 3187,
       "buy": 3187,
       "uten_hentetid": 3187,
-      "utelatt_antall": 246,
-      "under_en": 26
+      "limited_availability": 664,
+      "avrundet_ned": 246,
+      "under_en": 26,
+      "out_of_stock": 26
     },
     "372": {
       "name": "Montér Askøy",
+      "limited_availability": 648,
       "rows": 4621,
       "buy": 4621,
       "uten_hentetid": 4621,
-      "utelatt_antall": 199,
-      "under_en": 6
+      "in_stock": 3967,
+      "avrundet_ned": 199,
+      "under_en": 6,
+      "out_of_stock": 6
     },
     "356": {
       "name": "Montér Odda",
+      "in_stock": 3220,
       "rows": 3921,
       "buy": 3921,
       "uten_hentetid": 3921,
-      "utelatt_antall": 173,
-      "under_en": 6
+      "limited_availability": 695,
+      "avrundet_ned": 173,
+      "under_en": 6,
+      "out_of_stock": 6
     },
     "355": {
       "name": "Montér Suldal",
+      "limited_availability": 737,
       "rows": 4046,
       "buy": 4046,
       "uten_hentetid": 4046,
-      "utelatt_antall": 120,
-      "under_en": 1
+      "in_stock": 3308,
+      "avrundet_ned": 120,
+      "under_en": 1,
+      "out_of_stock": 1
     },
     "354": {
       "name": "Montér Bømlo",
@@ -674,346 +900,469 @@
     },
     "353": {
       "name": "Montér Stord",
+      "in_stock": 4169,
       "rows": 5016,
       "buy": 5016,
       "uten_hentetid": 5016,
-      "utelatt_antall": 201,
-      "under_en": 14
+      "limited_availability": 833,
+      "avrundet_ned": 201,
+      "under_en": 14,
+      "out_of_stock": 14
     },
     "352": {
       "name": "Montér Karmøy",
+      "in_stock": 3834,
       "rows": 4695,
       "buy": 4695,
       "uten_hentetid": 4695,
-      "utelatt_antall": 274,
+      "limited_availability": 831,
+      "avrundet_ned": 274,
       "under_en": 30,
+      "out_of_stock": 30,
       "prisformat": 1
     },
     "306": {
       "name": "Montér Nærbø",
+      "in_stock": 2744,
       "rows": 3296,
       "buy": 3296,
       "uten_hentetid": 3296,
-      "utelatt_antall": 131,
-      "under_en": 4
+      "limited_availability": 548,
+      "avrundet_ned": 131,
+      "under_en": 4,
+      "out_of_stock": 4
     },
     "305": {
       "name": "Montér Stavanger",
+      "limited_availability": 634,
       "rows": 4896,
       "buy": 4896,
       "uten_hentetid": 4896,
-      "utelatt_antall": 160,
-      "under_en": 51
+      "in_stock": 4211,
+      "avrundet_ned": 160,
+      "under_en": 51,
+      "out_of_stock": 51
     },
     "303": {
       "name": "Montér Randaberg",
+      "in_stock": 3673,
       "rows": 4330,
       "buy": 4330,
       "uten_hentetid": 4330,
-      "utelatt_antall": 167,
-      "under_en": 2
+      "limited_availability": 655,
+      "avrundet_ned": 167,
+      "under_en": 2,
+      "out_of_stock": 2
     },
     "302": {
       "name": "Montér Stormarked Forus",
+      "in_stock": 4944,
       "rows": 5646,
       "buy": 5646,
       "uten_hentetid": 5646,
-      "utelatt_antall": 214,
+      "limited_availability": 694,
+      "avrundet_ned": 214,
       "under_en": 8,
+      "out_of_stock": 8,
       "prisformat": 1
     },
     "301": {
       "name": "Montér Egersund",
+      "in_stock": 3780,
       "rows": 4362,
       "buy": 4362,
       "uten_hentetid": 4362,
-      "utelatt_antall": 170,
-      "under_en": 13
+      "limited_availability": 569,
+      "avrundet_ned": 170,
+      "under_en": 13,
+      "out_of_stock": 13
     },
     "388": {
       "name": "Montér Ørsta",
+      "in_stock": 2373,
       "rows": 2984,
       "buy": 2984,
       "uten_hentetid": 2984,
-      "utelatt_antall": 208,
-      "under_en": 31
+      "limited_availability": 580,
+      "avrundet_ned": 208,
+      "under_en": 31,
+      "out_of_stock": 31
     },
     "387": {
       "name": "Montér Brattvåg",
+      "in_stock": 2426,
       "rows": 3078,
       "buy": 3078,
       "uten_hentetid": 3078,
-      "utelatt_antall": 172,
+      "limited_availability": 640,
+      "avrundet_ned": 172,
       "under_en": 12,
+      "out_of_stock": 12,
       "prisformat": 1
     },
     "215": {
       "name": "Montér Lindesnes",
+      "in_stock": 3040,
       "rows": 3624,
       "buy": 3624,
       "uten_hentetid": 3624,
-      "utelatt_antall": 177,
+      "limited_availability": 576,
+      "avrundet_ned": 177,
       "under_en": 8,
+      "out_of_stock": 8,
       "prisformat": 1
     },
     "214": {
       "name": "Montér Mandal",
+      "in_stock": 3984,
       "rows": 4735,
       "buy": 4735,
       "uten_hentetid": 4735,
-      "utelatt_antall": 159,
-      "under_en": 11
+      "limited_availability": 740,
+      "avrundet_ned": 159,
+      "under_en": 11,
+      "out_of_stock": 11
     },
     "213": {
       "name": "Montér Vågsbygd",
+      "in_stock": 3953,
       "rows": 4752,
       "buy": 4752,
       "uten_hentetid": 4752,
-      "utelatt_antall": 312,
+      "limited_availability": 773,
+      "avrundet_ned": 312,
       "under_en": 26,
+      "out_of_stock": 26,
       "prisformat": 1
     },
     "212": {
       "name": "Montér Søgne",
+      "in_stock": 3441,
       "rows": 4117,
       "buy": 4117,
       "uten_hentetid": 4117,
-      "utelatt_antall": 203,
-      "under_en": 12
+      "limited_availability": 664,
+      "avrundet_ned": 203,
+      "under_en": 12,
+      "out_of_stock": 12
     },
     "211": {
       "name": "Montér Hovden",
+      "limited_availability": 468,
       "rows": 3200,
       "buy": 3200,
       "uten_hentetid": 3200,
-      "utelatt_antall": 143,
-      "under_en": 9
+      "in_stock": 2723,
+      "avrundet_ned": 143,
+      "under_en": 9,
+      "out_of_stock": 9
     },
     "209": {
       "name": "Montér Vennesla",
+      "in_stock": 3932,
       "rows": 4614,
       "buy": 4614,
       "uten_hentetid": 4614,
-      "utelatt_antall": 262,
+      "avrundet_ned": 262,
+      "limited_availability": 670,
       "under_en": 12,
+      "out_of_stock": 12,
       "prisformat": 1
     },
     "207": {
       "name": "Montér Grimstad",
+      "limited_availability": 802,
       "rows": 4441,
       "buy": 4441,
       "uten_hentetid": 4441,
-      "utelatt_antall": 211,
-      "under_en": 8
+      "in_stock": 3631,
+      "avrundet_ned": 211,
+      "under_en": 8,
+      "out_of_stock": 8
     },
     "204": {
       "name": "Montér Lillesand",
+      "in_stock": 3592,
       "rows": 4400,
       "buy": 4400,
       "uten_hentetid": 4400,
-      "utelatt_antall": 315,
-      "under_en": 16
+      "limited_availability": 792,
+      "avrundet_ned": 315,
+      "under_en": 16,
+      "out_of_stock": 16
     },
     "201": {
       "name": "Montér Tvedestrand",
+      "limited_availability": 765,
       "rows": 4861,
       "buy": 4861,
       "uten_hentetid": 4861,
-      "utelatt_antall": 225,
-      "under_en": 15
+      "in_stock": 4081,
+      "avrundet_ned": 225,
+      "under_en": 15,
+      "out_of_stock": 15
     },
     "172": {
       "name": "Montér Kongsvinger",
+      "in_stock": 4062,
       "rows": 5042,
       "buy": 5042,
       "uten_hentetid": 5042,
-      "utelatt_antall": 154,
+      "limited_availability": 978,
+      "avrundet_ned": 154,
       "under_en": 2,
+      "out_of_stock": 2,
       "prisformat": 2
     },
     "169": {
       "name": "Montér Vinstra",
+      "in_stock": 3694,
       "rows": 4576,
       "buy": 4576,
       "uten_hentetid": 4576,
-      "utelatt_antall": 170,
-      "under_en": 8
+      "limited_availability": 874,
+      "avrundet_ned": 170,
+      "under_en": 8,
+      "out_of_stock": 8
     },
     "166": {
       "name": "Montér Elverum",
+      "in_stock": 3716,
       "rows": 4810,
       "buy": 4810,
       "uten_hentetid": 4810,
-      "utelatt_antall": 158,
-      "under_en": 14
+      "limited_availability": 1080,
+      "avrundet_ned": 158,
+      "under_en": 14,
+      "out_of_stock": 14
     },
     "165": {
       "name": "Montér Stange",
+      "in_stock": 3390,
       "rows": 4060,
       "buy": 4060,
       "uten_hentetid": 4060,
-      "utelatt_antall": 131,
-      "under_en": 4
+      "limited_availability": 666,
+      "avrundet_ned": 131,
+      "under_en": 4,
+      "out_of_stock": 4
     },
     "164": {
       "name": "Montér Gjøvik",
+      "in_stock": 3493,
       "rows": 4241,
       "buy": 4241,
       "uten_hentetid": 4241,
-      "utelatt_antall": 121,
-      "under_en": 13
+      "limited_availability": 735,
+      "avrundet_ned": 121,
+      "under_en": 13,
+      "out_of_stock": 13
     },
     "163": {
       "name": "Montér Lillehammer",
+      "in_stock": 3775,
       "rows": 4620,
       "buy": 4620,
       "uten_hentetid": 4620,
-      "utelatt_antall": 121,
-      "under_en": 7
+      "limited_availability": 838,
+      "avrundet_ned": 121,
+      "under_en": 7,
+      "out_of_stock": 7
     },
     "162": {
       "name": "Montér Hamar",
+      "in_stock": 4179,
       "rows": 4903,
       "buy": 4903,
       "uten_hentetid": 4903,
-      "utelatt_antall": 213,
-      "under_en": 9
+      "limited_availability": 715,
+      "avrundet_ned": 213,
+      "under_en": 9,
+      "out_of_stock": 9
     },
     "161": {
       "name": "Montér Brumunddal",
+      "in_stock": 3498,
       "rows": 4331,
       "buy": 4331,
       "uten_hentetid": 4331,
-      "utelatt_antall": 105,
-      "under_en": 12
+      "limited_availability": 821,
+      "avrundet_ned": 105,
+      "under_en": 12,
+      "out_of_stock": 12
     },
     "108": {
       "name": "Montér Hønefoss",
+      "in_stock": 4160,
       "rows": 5059,
       "buy": 5059,
       "uten_hentetid": 5059,
-      "utelatt_antall": 206,
-      "under_en": 12
+      "limited_availability": 887,
+      "avrundet_ned": 206,
+      "under_en": 12,
+      "out_of_stock": 12
     },
     "156": {
       "name": "Montér Skien",
+      "in_stock": 4270,
       "rows": 5049,
       "buy": 5049,
       "uten_hentetid": 5049,
-      "utelatt_antall": 185,
+      "limited_availability": 771,
+      "avrundet_ned": 185,
       "under_en": 8,
+      "out_of_stock": 8,
       "prisformat": 1
     },
     "155": {
       "name": "Montér Porsgrunn",
+      "in_stock": 4983,
       "rows": 5771,
       "buy": 5771,
       "uten_hentetid": 5771,
-      "utelatt_antall": 271,
+      "limited_availability": 780,
+      "avrundet_ned": 271,
       "under_en": 8,
+      "out_of_stock": 8,
       "prisformat": 1
     },
     "153": {
       "name": "Montér Horten",
+      "in_stock": 3290,
       "rows": 3875,
       "buy": 3875,
       "uten_hentetid": 3875,
-      "utelatt_antall": 241,
-      "under_en": 18
+      "limited_availability": 567,
+      "avrundet_ned": 241,
+      "under_en": 18,
+      "out_of_stock": 18
     },
     "151": {
       "name": "Montér Larvik",
+      "in_stock": 3837,
       "rows": 4539,
       "buy": 4539,
       "uten_hentetid": 4539,
-      "utelatt_antall": 205,
+      "limited_availability": 685,
+      "avrundet_ned": 205,
       "under_en": 17,
+      "out_of_stock": 17,
       "prisformat": 1
     },
     "103": {
       "name": "Montér Eidsvoll",
+      "in_stock": 4393,
       "rows": 5196,
       "buy": 5196,
       "uten_hentetid": 5196,
-      "utelatt_antall": 127,
+      "limited_availability": 801,
+      "avrundet_ned": 127,
       "under_en": 2,
+      "out_of_stock": 2,
       "prisformat": 1
     },
     "106": {
       "name": "Montér Kongsberg",
+      "limited_availability": 966,
       "rows": 5737,
       "buy": 5737,
       "uten_hentetid": 5737,
-      "utelatt_antall": 195,
+      "in_stock": 4762,
+      "avrundet_ned": 195,
       "under_en": 9,
+      "out_of_stock": 9,
       "prisformat": 1
     },
     "371": {
       "name": "Montér Minde",
+      "in_stock": 5265,
       "rows": 6032,
       "buy": 6032,
       "uten_hentetid": 6032,
-      "utelatt_antall": 225,
+      "limited_availability": 763,
+      "avrundet_ned": 225,
       "under_en": 4,
+      "out_of_stock": 4,
       "prisformat": 2
     },
     "116": {
       "name": "Montér Lillestrøm",
+      "in_stock": 5182,
       "rows": 5973,
       "buy": 5973,
       "uten_hentetid": 5973,
-      "utelatt_antall": 176,
-      "under_en": 2
+      "avrundet_ned": 176,
+      "limited_availability": 789,
+      "under_en": 2,
+      "out_of_stock": 2
     },
     "184": {
       "name": "Montér Geilo",
+      "in_stock": 4989,
       "rows": 5900,
       "buy": 5900,
       "uten_hentetid": 5900,
-      "utelatt_antall": 207,
+      "limited_availability": 903,
+      "avrundet_ned": 207,
       "under_en": 8,
+      "out_of_stock": 8,
       "prisformat": 1
     },
     "183": {
       "name": "Montér Ål",
+      "in_stock": 3468,
       "rows": 4211,
       "buy": 4211,
       "uten_hentetid": 4211,
-      "utelatt_antall": 131,
-      "under_en": 6
+      "limited_availability": 737,
+      "avrundet_ned": 131,
+      "under_en": 6,
+      "out_of_stock": 6
     },
     "182": {
       "name": "Montér Hemsedal",
+      "in_stock": 3393,
       "rows": 4263,
       "buy": 4263,
       "uten_hentetid": 4263,
-      "utelatt_antall": 162,
-      "under_en": 7
+      "limited_availability": 863,
+      "avrundet_ned": 162,
+      "under_en": 7,
+      "out_of_stock": 7
     },
     "181": {
       "name": "Montér Nesbyen",
+      "limited_availability": 844,
       "rows": 4860,
       "buy": 4860,
       "uten_hentetid": 4860,
-      "utelatt_antall": 126,
-      "under_en": 2
+      "in_stock": 4014,
+      "avrundet_ned": 126,
+      "under_en": 2,
+      "out_of_stock": 2
     },
     "157": {
       "name": "Montér Revetal",
+      "in_stock": 4255,
       "rows": 4917,
       "buy": 4917,
       "uten_hentetid": 4917,
-      "utelatt_antall": 163,
+      "avrundet_ned": 163,
+      "limited_availability": 656,
       "under_en": 6,
+      "out_of_stock": 6,
       "prisformat": 1
     },
     "180": {
       "name": "Montér Gol",
+      "in_stock": 4074,
       "rows": 5073,
       "buy": 5073,
       "uten_hentetid": 5073,
-      "utelatt_antall": 138,
+      "limited_availability": 994,
+      "avrundet_ned": 138,
       "under_en": 5,
+      "out_of_stock": 5,
       "prisformat": 1
     }
   }
