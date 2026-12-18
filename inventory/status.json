@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:05:07.062689+00:00",
+  "updated": "2026-12-18T12:07:59.568865+00:00",
   "products": 20747,
   "totals": {
     "limited_availability": 98524,
@@ -99,7 +99,7 @@
     },
     "nx-adbd580000-20": {
       "name": "Montér Knarrlagsund",
-      "google_store_code": "nx-adbd580000-20",
+      "google_store_code": "592",
       "in_stock": 1461,
       "rows": 2303,
       "reserve": 2303,
@@ -203,7 +203,7 @@
     },
     "nx-adbd610000-50": {
       "name": "Montér Aure",
-      "google_store_code": "nx-adbd610000-50",
+      "google_store_code": "585",
       "in_stock": 1300,
       "rows": 1993,
       "reserve": 1993,
@@ -212,7 +212,7 @@
     },
     "nx-adbd590000-30": {
       "name": "Montér Fillan",
-      "google_store_code": "nx-adbd590000-30",
+      "google_store_code": "608",
       "limited_availability": 619,
       "rows": 1720,
       "reserve": 1720,
@@ -221,7 +221,7 @@
     },
     "nx-adbd600000-40": {
       "name": "Montér Stjørna",
-      "google_store_code": "nx-adbd600000-40",
+      "google_store_code": "577",
       "limited_availability": 758,
       "rows": 2314,
       "reserve": 2314,
@@ -230,7 +230,7 @@
     },
     "nx-adbd570000-10": {
       "name": "Montér Frøya",
-      "google_store_code": "nx-adbd570000-10",
+      "google_store_code": "587",
       "in_stock": 1232,
       "rows": 1798,
       "reserve": 1798,
