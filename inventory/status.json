@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:04:35.059509+00:00",
+  "updated": "2026-12-18T10:56:51.682282+00:00",
   "products": 20747,
   "totals": {
     "limited_availability": 98524,
@@ -19,6 +19,7 @@
   "stores": {
     "nx-adbd430000-30": {
       "name": "Montér Vøyenenga",
+      "google_store_code": "nx-adbd430000-30",
       "limited_availability": 652,
       "rows": 3102,
       "reserve": 3102,
@@ -28,6 +29,7 @@
     },
     "nx-adbd430000-40": {
       "name": "Montér Vollen",
+      "google_store_code": "312999",
       "limited_availability": 369,
       "rows": 1953,
       "reserve": 1953,
@@ -36,6 +38,7 @@
     },
     "nx-adbd430000-20": {
       "name": "Montér Asker",
+      "google_store_code": "nx-adbd430000-20",
       "in_stock": 3032,
       "rows": 3540,
       "reserve": 3540,
@@ -45,6 +48,7 @@
     },
     "nx-adbd250000-1": {
       "name": "Montér Østlyngen",
+      "google_store_code": "nx-adbd250000-1",
       "in_stock": 1800,
       "rows": 2622,
       "reserve": 2622,
@@ -55,6 +59,7 @@
     },
     "nx-adbd240000-10": {
       "name": "Montér Storkaas",
+      "google_store_code": "279158",
       "in_stock": 2102,
       "rows": 2879,
       "reserve": 2879,
@@ -63,6 +68,7 @@
     },
     "nx-adbf210000-1": {
       "name": "Montér Bloch",
+      "google_store_code": "nx-adbf210000-1",
       "limited_availability": 668,
       "rows": 2641,
       "reserve": 2641,
@@ -72,6 +78,7 @@
     },
     "nx-adbd110000-1": {
       "name": "Montér Ulefoss",
+      "google_store_code": "nx-adbd110000-1",
       "in_stock": 252,
       "rows": 427,
       "reserve": 427,
@@ -80,6 +87,7 @@
     },
     "nx-adbd280000-10": {
       "name": "Montér Båstad",
+      "google_store_code": "117944",
       "limited_availability": 181,
       "rows": 577,
       "reserve": 577,
@@ -91,6 +99,7 @@
     },
     "nx-adbd580000-20": {
       "name": "Montér Knarrlagsund",
+      "google_store_code": "nx-adbd580000-20",
       "in_stock": 1461,
       "rows": 2303,
       "reserve": 2303,
@@ -99,6 +108,7 @@
     },
     "nx-adbd410000-10": {
       "name": "Montér Storefoss",
+      "google_store_code": "255753",
       "limited_availability": 1090,
       "rows": 3975,
       "reserve": 3975,
@@ -108,6 +118,7 @@
     },
     "nx-adbd410000-20": {
       "name": "Montér Beitostølen",
+      "google_store_code": "nx-adbd410000-20",
       "in_stock": 1679,
       "rows": 2083,
       "reserve": 2083,
@@ -116,6 +127,7 @@
     },
     "nx-adbd380000-10": {
       "name": "Montér Kvinnherad",
+      "google_store_code": "163561",
       "limited_availability": 640,
       "rows": 2224,
       "reserve": 2224,
@@ -124,6 +136,7 @@
     },
     "nx-adbd450000-10": {
       "name": "Montér Flisa",
+      "google_store_code": "nx-adbd450000-10",
       "in_stock": 3085,
       "rows": 3965,
       "reserve": 3965,
@@ -132,6 +145,7 @@
     },
     "nx-adbd370000-10": {
       "name": "Montér Hatlestrand",
+      "google_store_code": "213393",
       "limited_availability": 419,
       "rows": 1562,
       "reserve": 1562,
@@ -141,6 +155,7 @@
     },
     "nx-adbf220000-10": {
       "name": "Montér Nordkapp",
+      "google_store_code": "302974",
       "in_stock": 1227,
       "rows": 2291,
       "reserve": 2291,
@@ -149,6 +164,7 @@
     },
     "nx-adbd630000-10": {
       "name": "Montér Måløy",
+      "google_store_code": "nx-adbd630000-10",
       "limited_availability": 716,
       "rows": 2544,
       "reserve": 2544,
@@ -160,6 +176,7 @@
     },
     "nx-adbd520000-10": {
       "name": "Montér Øygarden",
+      "google_store_code": "271050",
       "in_stock": 2484,
       "rows": 3314,
       "reserve": 3314,
@@ -168,6 +185,7 @@
     },
     "nx-adbd180000-1": {
       "name": "Montér Lofoten",
+      "google_store_code": "271051",
       "in_stock": 1993,
       "rows": 2864,
       "reserve": 2864,
@@ -176,6 +194,7 @@
     },
     "nx-adbd440000-10": {
       "name": "Montér Karasjok",
+      "google_store_code": "315330",
       "in_stock": 1128,
       "rows": 1886,
       "reserve": 1886,
@@ -184,6 +203,7 @@
     },
     "nx-adbd610000-50": {
       "name": "Montér Aure",
+      "google_store_code": "nx-adbd610000-50",
       "in_stock": 1300,
       "rows": 1993,
       "reserve": 1993,
@@ -192,6 +212,7 @@
     },
     "nx-adbd590000-30": {
       "name": "Montér Fillan",
+      "google_store_code": "nx-adbd590000-30",
       "limited_availability": 619,
       "rows": 1720,
       "reserve": 1720,
@@ -200,6 +221,7 @@
     },
     "nx-adbd600000-40": {
       "name": "Montér Stjørna",
+      "google_store_code": "nx-adbd600000-40",
       "limited_availability": 758,
       "rows": 2314,
       "reserve": 2314,
@@ -208,6 +230,7 @@
     },
     "nx-adbd570000-10": {
       "name": "Montér Frøya",
+      "google_store_code": "nx-adbd570000-10",
       "in_stock": 1232,
       "rows": 1798,
       "reserve": 1798,
@@ -216,6 +239,7 @@
     },
     "nx-adbd300000-30": {
       "name": "Montér Mo i Rana",
+      "google_store_code": "313523",
       "in_stock": 2448,
       "rows": 3234,
       "reserve": 3234,
@@ -227,6 +251,7 @@
     },
     "nx-adbd300000-20": {
       "name": "Montér Lovund",
+      "google_store_code": "308804",
       "in_stock": 1648,
       "rows": 2774,
       "reserve": 2774,
@@ -237,6 +262,7 @@
     },
     "nx-adbd300000-10": {
       "name": "Montér Lurøy",
+      "google_store_code": "307967",
       "in_stock": 1526,
       "rows": 2665,
       "reserve": 2665,
@@ -250,6 +276,7 @@
     },
     "nx-adbd400000-10": {
       "name": "Montér Sauda",
+      "google_store_code": "252146",
       "in_stock": 2165,
       "rows": 2826,
       "reserve": 2826,
@@ -258,6 +285,7 @@
     },
     "nx-adbd270000-1": {
       "name": "Montér Kvismo",
+      "google_store_code": "266205",
       "in_stock": 2521,
       "rows": 3316,
       "reserve": 3316,
@@ -267,6 +295,7 @@
     },
     "nx-adbd310000-10": {
       "name": "Montér Evje",
+      "google_store_code": "140112",
       "limited_availability": 811,
       "rows": 2631,
       "reserve": 2631,
@@ -276,6 +305,7 @@
     },
     "nx-adbd460000-1": {
       "name": "Montér Grong",
+      "google_store_code": "317750",
       "in_stock": 1635,
       "rows": 2381,
       "reserve": 2381,
@@ -284,6 +314,7 @@
     },
     "nx-adbd460000-2": {
       "name": "Montér Overhalla",
+      "google_store_code": "nx-adbd460000-2",
       "limited_availability": 623,
       "rows": 2533,
       "reserve": 2533,
@@ -292,6 +323,7 @@
     },
     "nx-adbd530000-10": {
       "name": "Montér Seljord",
+      "google_store_code": "nx-adbd530000-10",
       "in_stock": 3097,
       "rows": 4461,
       "reserve": 4461,
@@ -302,6 +334,7 @@
     },
     "nx-adbd480000-10": {
       "name": "Montér Koppang",
+      "google_store_code": "nx-adbd480000-10",
       "in_stock": 593,
       "rows": 1006,
       "reserve": 1006,
@@ -310,6 +343,7 @@
     },
     "nx-adbd340000-10": {
       "name": "Montér Klett",
+      "google_store_code": "310067",
       "in_stock": 1911,
       "rows": 2954,
       "reserve": 2954,
@@ -321,6 +355,7 @@
     },
     "nx-adbd330000-10": {
       "name": "Monter Seimen",
+      "google_store_code": "300247",
       "limited_availability": 1075,
       "rows": 2988,
       "reserve": 2988,
@@ -329,6 +364,7 @@
     },
     "nx-adbd290000-10": {
       "name": "Montér Kvam",
+      "google_store_code": "300252",
       "in_stock": 1561,
       "rows": 2077,
       "reserve": 2077,
@@ -337,6 +373,7 @@
     },
     "nx-adbd350000-10": {
       "name": "Montér Kragerø",
+      "google_store_code": "265277",
       "in_stock": 2963,
       "rows": 3670,
       "reserve": 3670,
@@ -346,6 +383,7 @@
     },
     "351": {
       "name": "Montér Stormarked Haugesund",
+      "google_store_code": "351",
       "in_stock": 5165,
       "rows": 6181,
       "buy": 6181,
@@ -358,6 +396,7 @@
     },
     "222": {
       "name": "Montér Vanse",
+      "google_store_code": "117086",
       "in_stock": 3596,
       "rows": 4590,
       "buy": 4590,
@@ -370,6 +409,7 @@
     },
     "221": {
       "name": "Montér Lyngdal",
+      "google_store_code": "117080",
       "in_stock": 3971,
       "rows": 4931,
       "buy": 4931,
@@ -382,6 +422,7 @@
     },
     "225": {
       "name": "Montér Kvinesdal",
+      "google_store_code": "254527",
       "in_stock": 3086,
       "rows": 3947,
       "buy": 3947,
@@ -394,6 +435,7 @@
     },
     "376": {
       "name": "Montér Førde",
+      "google_store_code": "376",
       "limited_availability": 1050,
       "rows": 4985,
       "buy": 4985,
@@ -405,6 +447,7 @@
     },
     "224": {
       "name": "Montér Flekkefjord",
+      "google_store_code": "254528",
       "in_stock": 3046,
       "rows": 3639,
       "buy": 3639,
@@ -417,6 +460,7 @@
     },
     "223": {
       "name": "Montér Farsund",
+      "google_store_code": "223",
       "in_stock": 3572,
       "rows": 4264,
       "buy": 4264,
@@ -429,6 +473,7 @@
     },
     "385": {
       "name": "Montér Røsand",
+      "google_store_code": "381",
       "in_stock": 3174,
       "rows": 3842,
       "buy": 3842,
@@ -440,6 +485,7 @@
     },
     "146": {
       "name": "Montér Svelvik",
+      "google_store_code": "259331",
       "in_stock": 4242,
       "rows": 5271,
       "buy": 5271,
@@ -452,6 +498,7 @@
     },
     "722": {
       "name": "Montér Brønnøysund",
+      "google_store_code": "278113",
       "limited_availability": 1355,
       "rows": 5346,
       "buy": 5346,
@@ -463,6 +510,7 @@
     },
     "728": {
       "name": "Montér Mosjøen",
+      "google_store_code": "728",
       "in_stock": 3879,
       "rows": 4716,
       "buy": 4716,
@@ -474,6 +522,7 @@
     },
     "730": {
       "name": "Montér Ørnes",
+      "google_store_code": "278121",
       "limited_availability": 1225,
       "rows": 5223,
       "buy": 5223,
@@ -485,6 +534,7 @@
     },
     "731": {
       "name": "Montér Halsa",
+      "google_store_code": "278120",
       "in_stock": 2969,
       "rows": 3653,
       "buy": 3653,
@@ -496,6 +546,7 @@
     },
     "726": {
       "name": "Montér Herøy",
+      "google_store_code": "278114",
       "in_stock": 2848,
       "rows": 3586,
       "buy": 3586,
@@ -508,6 +559,7 @@
     },
     "725": {
       "name": "Montér Sandnessjøen",
+      "google_store_code": "278119",
       "limited_availability": 1285,
       "rows": 6111,
       "buy": 6111,
@@ -520,6 +572,7 @@
     },
     "723": {
       "name": "Montér Vega",
+      "google_store_code": "278117",
       "in_stock": 2688,
       "rows": 3173,
       "buy": 3173,
@@ -531,6 +584,7 @@
     },
     "145": {
       "name": "Montér Hurum",
+      "google_store_code": "251179",
       "in_stock": 3394,
       "rows": 4160,
       "buy": 4160,
@@ -542,6 +596,7 @@
     },
     "208": {
       "name": "Montér Randesund",
+      "google_store_code": "208",
       "in_stock": 4528,
       "rows": 5371,
       "buy": 5371,
@@ -553,6 +608,7 @@
     },
     "143": {
       "name": "Montér Gulskogen",
+      "google_store_code": "11274",
       "in_stock": 4278,
       "rows": 5165,
       "buy": 5165,
@@ -564,6 +620,7 @@
     },
     "786": {
       "name": "Montér Storslett",
+      "google_store_code": "786",
       "in_stock": 3427,
       "rows": 4309,
       "buy": 4309,
@@ -576,6 +633,7 @@
     },
     "785": {
       "name": "Montér Storsteinnes",
+      "google_store_code": "785",
       "in_stock": 2622,
       "rows": 3268,
       "buy": 3268,
@@ -587,6 +645,7 @@
     },
     "784": {
       "name": "Montér Finnsnes",
+      "google_store_code": "784",
       "in_stock": 4149,
       "rows": 5062,
       "buy": 5062,
@@ -598,6 +657,7 @@
     },
     "783": {
       "name": "Montér Tromsdalen",
+      "google_store_code": "302843",
       "in_stock": 2897,
       "rows": 3395,
       "buy": 3395,
@@ -609,6 +669,7 @@
     },
     "781": {
       "name": "Montér Tromsø",
+      "google_store_code": "781",
       "in_stock": 6120,
       "rows": 7206,
       "buy": 7206,
@@ -620,6 +681,7 @@
     },
     "769": {
       "name": "Montér Andenes",
+      "google_store_code": "769",
       "in_stock": 3806,
       "rows": 4512,
       "buy": 4512,
@@ -631,6 +693,7 @@
     },
     "768": {
       "name": "Montér Øksnes",
+      "google_store_code": "768",
       "in_stock": 2579,
       "rows": 3132,
       "buy": 3132,
@@ -642,6 +705,7 @@
     },
     "767": {
       "name": "Montér Sortland",
+      "google_store_code": "302829",
       "limited_availability": 872,
       "rows": 4269,
       "buy": 4269,
@@ -653,6 +717,7 @@
     },
     "765": {
       "name": "Montér Narvik",
+      "google_store_code": "302807",
       "in_stock": 3974,
       "rows": 4782,
       "buy": 4782,
@@ -664,6 +729,7 @@
     },
     "760": {
       "name": "Montér Harstad",
+      "google_store_code": "760",
       "limited_availability": 1007,
       "rows": 6638,
       "buy": 6638,
@@ -675,6 +741,7 @@
     },
     "374": {
       "name": "Montér Åsane",
+      "google_store_code": "374",
       "in_stock": 5275,
       "rows": 6132,
       "buy": 6132,
@@ -687,6 +754,7 @@
     },
     "392": {
       "name": "Montér Brekstad",
+      "google_store_code": "392",
       "in_stock": 4222,
       "rows": 5124,
       "buy": 5124,
@@ -696,6 +764,7 @@
     },
     "373": {
       "name": "Montér Os Byggsenter",
+      "google_store_code": "373",
       "in_stock": 3749,
       "rows": 4438,
       "buy": 4438,
@@ -707,6 +776,7 @@
     },
     "122": {
       "name": "Montér Vestby",
+      "google_store_code": "122",
       "in_stock": 4306,
       "rows": 5165,
       "buy": 5165,
@@ -718,6 +788,7 @@
     },
     "119": {
       "name": "Montér Stabekk",
+      "google_store_code": "119",
       "in_stock": 4770,
       "rows": 5693,
       "buy": 5693,
@@ -730,6 +801,7 @@
     },
     "174": {
       "name": "Montér Almenningsbutikken AS",
+      "google_store_code": "174",
       "in_stock": 3103,
       "rows": 3910,
       "buy": 3910,
@@ -741,6 +813,7 @@
     },
     "307": {
       "name": "Montér Bryne",
+      "google_store_code": "307",
       "in_stock": 3918,
       "rows": 4757,
       "buy": 4757,
@@ -752,6 +825,7 @@
     },
     "142": {
       "name": "Montér Holmestrand",
+      "google_store_code": "142",
       "in_stock": 4726,
       "rows": 5632,
       "buy": 5632,
@@ -763,6 +837,7 @@
     },
     "141": {
       "name": "Montér Tønsberg",
+      "google_store_code": "141",
       "in_stock": 6152,
       "rows": 7145,
       "buy": 7145,
@@ -774,6 +849,7 @@
     },
     "118": {
       "name": "Montér Jessheim",
+      "google_store_code": "118",
       "in_stock": 4187,
       "rows": 4746,
       "buy": 4746,
@@ -783,6 +859,7 @@
     },
     "206": {
       "name": "Montér Risør",
+      "google_store_code": "206",
       "in_stock": 3996,
       "rows": 4915,
       "buy": 4915,
@@ -795,6 +872,7 @@
     },
     "358": {
       "name": "Montér Etne",
+      "google_store_code": "358",
       "in_stock": 3188,
       "rows": 3960,
       "buy": 3960,
@@ -807,6 +885,7 @@
     },
     "112": {
       "name": "Montér Halden",
+      "google_store_code": "112",
       "in_stock": 5026,
       "rows": 5795,
       "buy": 5795,
@@ -818,6 +897,7 @@
     },
     "173": {
       "name": "Montér Trysil",
+      "google_store_code": "173",
       "in_stock": 3536,
       "rows": 4190,
       "buy": 4190,
@@ -829,6 +909,7 @@
     },
     "111": {
       "name": "Montér Lier",
+      "google_store_code": "111",
       "in_stock": 4554,
       "rows": 5393,
       "buy": 5393,
@@ -840,6 +921,7 @@
     },
     "384": {
       "name": "Montér Rauma",
+      "google_store_code": "384",
       "in_stock": 4175,
       "rows": 5064,
       "buy": 5064,
@@ -851,6 +933,7 @@
     },
     "382": {
       "name": "Montér Eidsvåg i Romsdal",
+      "google_store_code": "382",
       "in_stock": 2497,
       "rows": 3187,
       "buy": 3187,
@@ -862,6 +945,7 @@
     },
     "372": {
       "name": "Montér Askøy",
+      "google_store_code": "372",
       "limited_availability": 648,
       "rows": 4621,
       "buy": 4621,
@@ -873,6 +957,7 @@
     },
     "356": {
       "name": "Montér Odda",
+      "google_store_code": "356",
       "in_stock": 3220,
       "rows": 3921,
       "buy": 3921,
@@ -884,6 +969,7 @@
     },
     "355": {
       "name": "Montér Suldal",
+      "google_store_code": "355",
       "limited_availability": 737,
       "rows": 4046,
       "buy": 4046,
@@ -895,11 +981,13 @@
     },
     "354": {
       "name": "Montér Bømlo",
+      "google_store_code": "354",
       "rows": 0,
       "tom_kilde": 1
     },
     "353": {
       "name": "Montér Stord",
+      "google_store_code": "353",
       "in_stock": 4169,
       "rows": 5016,
       "buy": 5016,
@@ -911,6 +999,7 @@
     },
     "352": {
       "name": "Montér Karmøy",
+      "google_store_code": "352",
       "in_stock": 3834,
       "rows": 4695,
       "buy": 4695,
@@ -923,6 +1012,7 @@
     },
     "306": {
       "name": "Montér Nærbø",
+      "google_store_code": "306",
       "in_stock": 2744,
       "rows": 3296,
       "buy": 3296,
@@ -934,6 +1024,7 @@
     },
     "305": {
       "name": "Montér Stavanger",
+      "google_store_code": "305",
       "limited_availability": 634,
       "rows": 4896,
       "buy": 4896,
@@ -945,6 +1036,7 @@
     },
     "303": {
       "name": "Montér Randaberg",
+      "google_store_code": "303",
       "in_stock": 3673,
       "rows": 4330,
       "buy": 4330,
@@ -956,6 +1048,7 @@
     },
     "302": {
       "name": "Montér Stormarked Forus",
+      "google_store_code": "302",
       "in_stock": 4944,
       "rows": 5646,
       "buy": 5646,
@@ -968,6 +1061,7 @@
     },
     "301": {
       "name": "Montér Egersund",
+      "google_store_code": "301",
       "in_stock": 3780,
       "rows": 4362,
       "buy": 4362,
@@ -979,6 +1073,7 @@
     },
     "388": {
       "name": "Montér Ørsta",
+      "google_store_code": "388",
       "in_stock": 2373,
       "rows": 2984,
       "buy": 2984,
@@ -990,6 +1085,7 @@
     },
     "387": {
       "name": "Montér Brattvåg",
+      "google_store_code": "387",
       "in_stock": 2426,
       "rows": 3078,
       "buy": 3078,
@@ -1002,6 +1098,7 @@
     },
     "215": {
       "name": "Montér Lindesnes",
+      "google_store_code": "215",
       "in_stock": 3040,
       "rows": 3624,
       "buy": 3624,
@@ -1014,6 +1111,7 @@
     },
     "214": {
       "name": "Montér Mandal",
+      "google_store_code": "214",
       "in_stock": 3984,
       "rows": 4735,
       "buy": 4735,
@@ -1025,6 +1123,7 @@
     },
     "213": {
       "name": "Montér Vågsbygd",
+      "google_store_code": "213",
       "in_stock": 3953,
       "rows": 4752,
       "buy": 4752,
@@ -1037,6 +1136,7 @@
     },
     "212": {
       "name": "Montér Søgne",
+      "google_store_code": "212",
       "in_stock": 3441,
       "rows": 4117,
       "buy": 4117,
@@ -1048,6 +1148,7 @@
     },
     "211": {
       "name": "Montér Hovden",
+      "google_store_code": "211",
       "limited_availability": 468,
       "rows": 3200,
       "buy": 3200,
@@ -1059,6 +1160,7 @@
     },
     "209": {
       "name": "Montér Vennesla",
+      "google_store_code": "20901",
       "in_stock": 3932,
       "rows": 4614,
       "buy": 4614,
@@ -1071,6 +1173,7 @@
     },
     "207": {
       "name": "Montér Grimstad",
+      "google_store_code": "207",
       "limited_availability": 802,
       "rows": 4441,
       "buy": 4441,
@@ -1082,6 +1185,7 @@
     },
     "204": {
       "name": "Montér Lillesand",
+      "google_store_code": "204",
       "in_stock": 3592,
       "rows": 4400,
       "buy": 4400,
@@ -1093,6 +1197,7 @@
     },
     "201": {
       "name": "Montér Tvedestrand",
+      "google_store_code": "201",
       "limited_availability": 765,
       "rows": 4861,
       "buy": 4861,
@@ -1104,6 +1209,7 @@
     },
     "172": {
       "name": "Montér Kongsvinger",
+      "google_store_code": "172",
       "in_stock": 4062,
       "rows": 5042,
       "buy": 5042,
@@ -1116,6 +1222,7 @@
     },
     "169": {
       "name": "Montér Vinstra",
+      "google_store_code": "169",
       "in_stock": 3694,
       "rows": 4576,
       "buy": 4576,
@@ -1127,6 +1234,7 @@
     },
     "166": {
       "name": "Montér Elverum",
+      "google_store_code": "166",
       "in_stock": 3716,
       "rows": 4810,
       "buy": 4810,
@@ -1138,6 +1246,7 @@
     },
     "165": {
       "name": "Montér Stange",
+      "google_store_code": "165",
       "in_stock": 3390,
       "rows": 4060,
       "buy": 4060,
@@ -1149,6 +1258,7 @@
     },
     "164": {
       "name": "Montér Gjøvik",
+      "google_store_code": "164",
       "in_stock": 3493,
       "rows": 4241,
       "buy": 4241,
@@ -1160,6 +1270,7 @@
     },
     "163": {
       "name": "Montér Lillehammer",
+      "google_store_code": "163",
       "in_stock": 3775,
       "rows": 4620,
       "buy": 4620,
@@ -1171,6 +1282,7 @@
     },
     "162": {
       "name": "Montér Hamar",
+      "google_store_code": "162",
       "in_stock": 4179,
       "rows": 4903,
       "buy": 4903,
@@ -1182,6 +1294,7 @@
     },
     "161": {
       "name": "Montér Brumunddal",
+      "google_store_code": "161",
       "in_stock": 3498,
       "rows": 4331,
       "buy": 4331,
@@ -1193,6 +1306,7 @@
     },
     "108": {
       "name": "Montér Hønefoss",
+      "google_store_code": "108",
       "in_stock": 4160,
       "rows": 5059,
       "buy": 5059,
@@ -1204,6 +1318,7 @@
     },
     "156": {
       "name": "Montér Skien",
+      "google_store_code": "156",
       "in_stock": 4270,
       "rows": 5049,
       "buy": 5049,
@@ -1216,6 +1331,7 @@
     },
     "155": {
       "name": "Montér Porsgrunn",
+      "google_store_code": "155",
       "in_stock": 4983,
       "rows": 5771,
       "buy": 5771,
@@ -1228,6 +1344,7 @@
     },
     "153": {
       "name": "Montér Horten",
+      "google_store_code": "153",
       "in_stock": 3290,
       "rows": 3875,
       "buy": 3875,
@@ -1239,6 +1356,7 @@
     },
     "151": {
       "name": "Montér Larvik",
+      "google_store_code": "151",
       "in_stock": 3837,
       "rows": 4539,
       "buy": 4539,
@@ -1251,6 +1369,7 @@
     },
     "103": {
       "name": "Montér Eidsvoll",
+      "google_store_code": "103",
       "in_stock": 4393,
       "rows": 5196,
       "buy": 5196,
@@ -1263,6 +1382,7 @@
     },
     "106": {
       "name": "Montér Kongsberg",
+      "google_store_code": "106",
       "limited_availability": 966,
       "rows": 5737,
       "buy": 5737,
@@ -1275,6 +1395,7 @@
     },
     "371": {
       "name": "Montér Minde",
+      "google_store_code": "371",
       "in_stock": 5265,
       "rows": 6032,
       "buy": 6032,
@@ -1287,6 +1408,7 @@
     },
     "116": {
       "name": "Montér Lillestrøm",
+      "google_store_code": "116",
       "in_stock": 5182,
       "rows": 5973,
       "buy": 5973,
@@ -1298,6 +1420,7 @@
     },
     "184": {
       "name": "Montér Geilo",
+      "google_store_code": "184",
       "in_stock": 4989,
       "rows": 5900,
       "buy": 5900,
@@ -1310,6 +1433,7 @@
     },
     "183": {
       "name": "Montér Ål",
+      "google_store_code": "183",
       "in_stock": 3468,
       "rows": 4211,
       "buy": 4211,
@@ -1321,6 +1445,7 @@
     },
     "182": {
       "name": "Montér Hemsedal",
+      "google_store_code": "182",
       "in_stock": 3393,
       "rows": 4263,
       "buy": 4263,
@@ -1332,6 +1457,7 @@
     },
     "181": {
       "name": "Montér Nesbyen",
+      "google_store_code": "181",
       "limited_availability": 844,
       "rows": 4860,
       "buy": 4860,
@@ -1343,6 +1469,7 @@
     },
     "157": {
       "name": "Montér Revetal",
+      "google_store_code": "157",
       "in_stock": 4255,
       "rows": 4917,
       "buy": 4917,
@@ -1355,6 +1482,7 @@
     },
     "180": {
       "name": "Montér Gol",
+      "google_store_code": "180",
       "in_stock": 4074,
       "rows": 5073,
       "buy": 5073,
