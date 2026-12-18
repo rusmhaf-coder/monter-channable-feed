@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:03:40.208642+00:00",
+  "updated": "2026-12-18T12:05:07.062689+00:00",
   "products": 20747,
   "totals": {
     "limited_availability": 98524,
@@ -38,7 +38,7 @@
     },
     "nx-adbd430000-20": {
       "name": "Montér Asker",
-      "google_store_code": "nx-adbd430000-20",
+      "google_store_code": "102975",
       "in_stock": 3032,
       "rows": 3540,
       "reserve": 3540,
