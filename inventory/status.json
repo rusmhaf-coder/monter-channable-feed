@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-18T08:49:08.548351+00:00",
+  "updated": "2026-12-18T08:58:32.348231+00:00",
   "products": 20747,
   "totals": {
-    "rows": 516728,
-    "reserve": 94097,
-    "uten_hentetid": 516728,
+    "rows": 516739,
+    "reserve": 94093,
+    "uten_hentetid": 516739,
     "prisformat": 46,
     "utelatt_prisrad": 6,
-    "utelatt_antall": 16665,
-    "under_en": 987,
-    "buy": 422631,
+    "utelatt_antall": 16666,
+    "under_en": 986,
+    "buy": 422646,
     "tom_kilde": 1
   },
   "main_checked": false,
@@ -71,9 +71,9 @@
     },
     "nx-adbd580000-20": {
       "name": "Montér Knarrlagsund",
-      "rows": 2302,
-      "reserve": 2302,
-      "uten_hentetid": 2302
+      "rows": 2303,
+      "reserve": 2303,
+      "uten_hentetid": 2303
     },
     "nx-adbd410000-10": {
       "name": "Montér Storefoss",
@@ -109,9 +109,9 @@
     },
     "nx-adbf220000-10": {
       "name": "Montér Nordkapp",
-      "rows": 2290,
-      "reserve": 2290,
-      "uten_hentetid": 2290
+      "rows": 2291,
+      "reserve": 2291,
+      "uten_hentetid": 2291
     },
     "nx-adbd630000-10": {
       "name": "Montér Måløy",
@@ -129,9 +129,9 @@
     },
     "nx-adbd180000-1": {
       "name": "Montér Lofoten",
-      "rows": 2854,
-      "reserve": 2854,
-      "uten_hentetid": 2854
+      "rows": 2864,
+      "reserve": 2864,
+      "uten_hentetid": 2864
     },
     "nx-adbd440000-10": {
       "name": "Montér Karasjok",
@@ -141,9 +141,9 @@
     },
     "nx-adbd610000-50": {
       "name": "Montér Aure",
-      "rows": 2000,
-      "reserve": 2000,
-      "uten_hentetid": 2000
+      "rows": 1993,
+      "reserve": 1993,
+      "uten_hentetid": 1993
     },
     "nx-adbd590000-30": {
       "name": "Montér Fillan",
@@ -159,9 +159,9 @@
     },
     "nx-adbd570000-10": {
       "name": "Montér Frøya",
-      "rows": 1800,
-      "reserve": 1800,
-      "uten_hentetid": 1800
+      "rows": 1798,
+      "reserve": 1798,
+      "uten_hentetid": 1798
     },
     "nx-adbd300000-30": {
       "name": "Montér Mo i Rana",
@@ -174,17 +174,17 @@
     },
     "nx-adbd300000-20": {
       "name": "Montér Lovund",
-      "rows": 2776,
-      "reserve": 2776,
-      "uten_hentetid": 2776,
+      "rows": 2774,
+      "reserve": 2774,
+      "uten_hentetid": 2774,
       "prisformat": 2,
       "utelatt_prisrad": 2
     },
     "nx-adbd300000-10": {
       "name": "Montér Lurøy",
-      "rows": 2668,
-      "reserve": 2668,
-      "uten_hentetid": 2668,
+      "rows": 2665,
+      "reserve": 2665,
+      "uten_hentetid": 2665,
       "prisformat": 1,
       "utelatt_prisrad": 1,
       "utelatt_antall": 1,
@@ -212,15 +212,15 @@
     },
     "nx-adbd460000-1": {
       "name": "Montér Grong",
-      "rows": 2382,
-      "reserve": 2382,
-      "uten_hentetid": 2382
+      "rows": 2381,
+      "reserve": 2381,
+      "uten_hentetid": 2381
     },
     "nx-adbd460000-2": {
       "name": "Montér Overhalla",
-      "rows": 2534,
-      "reserve": 2534,
-      "uten_hentetid": 2534
+      "rows": 2533,
+      "reserve": 2533,
+      "uten_hentetid": 2533
     },
     "nx-adbd530000-10": {
       "name": "Montér Seljord",
@@ -327,9 +327,9 @@
     },
     "385": {
       "name": "Montér Røsand",
-      "rows": 3843,
-      "buy": 3843,
-      "uten_hentetid": 3843,
+      "rows": 3842,
+      "buy": 3842,
+      "uten_hentetid": 3842,
       "utelatt_antall": 125,
       "under_en": 12
     },
@@ -344,9 +344,9 @@
     },
     "722": {
       "name": "Montér Brønnøysund",
-      "rows": 5345,
-      "buy": 5345,
-      "uten_hentetid": 5345,
+      "rows": 5346,
+      "buy": 5346,
+      "uten_hentetid": 5346,
       "utelatt_antall": 184,
       "under_en": 17
     },
@@ -385,18 +385,18 @@
     },
     "725": {
       "name": "Montér Sandnessjøen",
-      "rows": 6113,
-      "buy": 6113,
-      "uten_hentetid": 6113,
-      "utelatt_antall": 189,
+      "rows": 6111,
+      "buy": 6111,
+      "uten_hentetid": 6111,
+      "utelatt_antall": 190,
       "under_en": 6,
       "prisformat": 1
     },
     "723": {
       "name": "Montér Vega",
-      "rows": 3172,
-      "buy": 3172,
-      "uten_hentetid": 3172,
+      "rows": 3173,
+      "buy": 3173,
+      "uten_hentetid": 3173,
       "utelatt_antall": 60,
       "under_en": 1
     },
@@ -435,57 +435,57 @@
     },
     "785": {
       "name": "Montér Storsteinnes",
-      "rows": 3269,
-      "buy": 3269,
-      "uten_hentetid": 3269,
+      "rows": 3268,
+      "buy": 3268,
+      "uten_hentetid": 3268,
       "utelatt_antall": 50,
       "under_en": 3
     },
     "784": {
       "name": "Montér Finnsnes",
-      "rows": 5064,
-      "buy": 5064,
-      "uten_hentetid": 5064,
-      "utelatt_antall": 145,
+      "rows": 5062,
+      "buy": 5062,
+      "uten_hentetid": 5062,
+      "utelatt_antall": 144,
       "under_en": 4
     },
     "783": {
       "name": "Montér Tromsdalen",
-      "rows": 3394,
-      "buy": 3394,
-      "uten_hentetid": 3394,
-      "utelatt_antall": 77,
+      "rows": 3395,
+      "buy": 3395,
+      "uten_hentetid": 3395,
+      "utelatt_antall": 78,
       "under_en": 2
     },
     "781": {
       "name": "Montér Tromsø",
-      "rows": 7203,
-      "buy": 7203,
-      "uten_hentetid": 7203,
+      "rows": 7206,
+      "buy": 7206,
+      "uten_hentetid": 7206,
       "utelatt_antall": 134,
       "under_en": 6
     },
     "769": {
       "name": "Montér Andenes",
-      "rows": 4504,
-      "buy": 4504,
-      "uten_hentetid": 4504,
+      "rows": 4512,
+      "buy": 4512,
+      "uten_hentetid": 4512,
       "utelatt_antall": 104,
       "under_en": 1
     },
     "768": {
       "name": "Montér Øksnes",
-      "rows": 3124,
-      "buy": 3124,
-      "uten_hentetid": 3124,
+      "rows": 3132,
+      "buy": 3132,
+      "uten_hentetid": 3132,
       "utelatt_antall": 69,
-      "under_en": 5
+      "under_en": 4
     },
     "767": {
       "name": "Montér Sortland",
-      "rows": 4268,
-      "buy": 4268,
-      "uten_hentetid": 4268,
+      "rows": 4269,
+      "buy": 4269,
+      "uten_hentetid": 4269,
       "utelatt_antall": 74,
       "under_en": 3
     },
@@ -499,9 +499,9 @@
     },
     "760": {
       "name": "Montér Harstad",
-      "rows": 6639,
-      "buy": 6639,
-      "uten_hentetid": 6639,
+      "rows": 6638,
+      "buy": 6638,
+      "uten_hentetid": 6638,
       "utelatt_antall": 171,
       "under_en": 4
     },
@@ -516,9 +516,9 @@
     },
     "392": {
       "name": "Montér Brekstad",
-      "rows": 5125,
-      "buy": 5125,
-      "uten_hentetid": 5125,
+      "rows": 5124,
+      "buy": 5124,
+      "uten_hentetid": 5124,
       "utelatt_antall": 79
     },
     "373": {
